@@ -1,7 +1,7 @@
 Dit is een wiki voor It Landscapes
 
 # Docker
-    -docker run : to be able to open the file
+    - docker run : to be able to open the file
     - -d : To open the container in detached mode (In background)
     - -p 80:80 : Assigns port 80 of the host to port 80 of the container
     - Docker/getting-started : the image being used You can combine multiple flags such as -d to shorten the entire command.
