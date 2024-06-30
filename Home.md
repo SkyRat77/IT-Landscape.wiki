@@ -1,6 +1,15 @@
 Dit is een wiki voor It Landscapes
 
 # Docker
+
+- Docker is an open-source platform that is made to simplify building, sharing and performing containers.
+It allows applications and their dependencies to be isolated in lightweight, self-functioning environments known as Docker-containers.
+These containers can then be used on nearly every system with Docker installed, regardless of the underlying infrastructure.
+
+- Docker containers have to first get created before you can use them.
+This happens by use of a dockerfile. This file contains instructions to build an image.
+A Docker image can then be started. A started image is then known as a container.
+
     - docker run : to be able to open the file
     - -d : To open the container in detached mode (In background)
     - -p 80:80 : Assigns port 80 of the host to port 80 of the container
