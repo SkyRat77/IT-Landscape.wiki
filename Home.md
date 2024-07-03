@@ -10,14 +10,29 @@ These containers can then be used on nearly every system with Docker installed, 
 This happens by use of a dockerfile. This file contains instructions to build an image.
 A Docker image can then be started. A started image is then known as a container.
 
-    - docker run : to be able to open the file
-    - -d : To open the container in detached mode (In background)
-    - -p 80:80 : Assigns port 80 of the host to port 80 of the container
-    - Docker/getting-started : the image being used You can combine multiple flags such as -d to shorten the entire command.
-    - docker build -t getting-started : This command uses the Dockerfile to create a new container image
-    - docker ps : to get the ID of the container
-    - docker stop : to stop the container
-    - docker rm : to remove the container
+- Images:
+    - Docker-images form the base of Docker-containers.
+    - Docker-images are read-only templates with wich Docker-containers can be made.
+    - Images contain the applicationcode, runtime, libraries, dependencies and other configurationfiles that are needed to run an application.
+
+- Containers:
+    - Docker-containers are portable, executable units that are based on Docker-images.
+    - Every container is isolated from other containers and contain all that is needed to run a specific application, including the runtime, files en resources.
+
+- Dockerfile:
+    - A Dockerfile is a text file that contains instructions for building a Docker image.
+    - It contains all the steps needed to configure the environment, build the application, and create the image needed to run the application in a container.
+
+- code
+
+    `docker run : to be able to open the file`
+    `-d : To open the container in detached mode (In background)`
+    `-p 80:80 : Assigns port 80 of the host to port 80 of the container`
+    `Docker/getting-started : the image being used You can combine multiple flags such as -dp to shorten the entire command.`
+    `docker build -t getting-started : This command uses the Dockerfile to create a new container image`
+    `docker ps : to get the ID of the container`
+    `docker stop : to stop the container`
+    `docker rm : to remove the container`
 
 # CMS
 
