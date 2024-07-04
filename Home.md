@@ -1,4 +1,4 @@
-Dit is een wiki voor It Landscapes
+A Wiki made for It-Landscapes
 
 # Docker
 
@@ -23,6 +23,11 @@ A Docker image can then be started. A started image is then known as a container
     - A Dockerfile is a text file that contains instructions for building a Docker image.
     - It contains all the steps needed to configure the environment, build the application, and create the image needed to run the application in a container.
 
+- Installation:
+    - download the Docker Desktop variant for your computertype [here](https://www.docker.com/products/docker-desktop/).
+    - Type the following command in your terminal: docker run -dp 80:80 docker/getting-started
+    - Open your browser to http://localhost with the aforementioned port 80:80 like [this](http://localhost:8080/).
+
 - code
 
     `docker run : to be able to open the file`
@@ -33,6 +38,12 @@ A Docker image can then be started. A started image is then known as a container
     `docker ps : to get the ID of the container`
     `docker stop : to stop the container`
     `docker rm : to remove the container`
+
+- Docker Compose
+
+    - Docker Compose is a tool that allows you to easily define and manage multi-container Docker applications using a YAML-configuration file.
+Docker Compose allows you to specify your application's various services, network settings, volumes, and other configuration options,
+making it easier to build and deploy complex application stacks.
 
 # CMS
 
