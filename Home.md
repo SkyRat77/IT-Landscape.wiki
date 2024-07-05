@@ -48,6 +48,8 @@ making it easier to build and deploy complex application stacks.
     - Service: Represents a container that performs a specific task as part of your application.
 This could for example be a web server, a database, or a cache service.
 
+    - docker-compose.yml: Is a YAML configuration file that defines your application's services, network settings, volumes, and other configuration options.
+
 # CMS
 
 # Databanken
