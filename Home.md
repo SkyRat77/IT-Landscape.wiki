@@ -45,6 +45,9 @@ A Docker image can then be started. A started image is then known as a container
 Docker Compose allows you to specify your application's various services, network settings, volumes, and other configuration options,
 making it easier to build and deploy complex application stacks.
 
+    - Service: Represents a container that performs a specific task as part of your application.
+This could for example be a web server, a database, or a cache service.
+
 # CMS
 
 # Databanken
