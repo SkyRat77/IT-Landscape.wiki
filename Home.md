@@ -51,6 +51,9 @@ This could for example be a web server, a database, or a cache service.
     - docker-compose.yml: Is a [YAML](https://en.wikipedia.org/wiki/YAML) configuration file that defines your application's services, network settings, volumes, and other configuration options.
 
 # CMS
+- Pull
+    - Pull cms system of your choise (In this case wordpress) by typing this line in your command prompt.
+    `docker pull wordpress`
 
 # Databanken
 - Databases
