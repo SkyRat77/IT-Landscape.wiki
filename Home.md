@@ -59,6 +59,8 @@ This could for example be a web server, a database, or a cache service.
     - Pull cms system of your choise (In this case wordpress) by typing this line in your command prompt.
     `docker pull wordpress`
 
+![Wordpress](C:\Users\Mathi\Pictures\2024-08-17 16_00_59-Settings.png)
+
 # Databanken
 - Databases
     - Databases are systems that store, modify, and access structured collections of information electronically.
