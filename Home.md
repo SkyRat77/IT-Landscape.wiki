@@ -59,7 +59,7 @@ This could for example be a web server, a database, or a cache service.
     - Pull cms system of your choise (In this case wordpress) by typing this line in your command prompt.
     `docker pull wordpress`
 
-![Wordpress](C:\Users\Mathi\Pictures\2024-08-17 16_00_59-Settings.png)
+![Wordpress](https://github.com/user-attachments/assets/83a02352-b6ca-4fec-b243-59cde48f340f)
 
 # Databanken
 - Databases
