@@ -51,6 +51,10 @@ This could for example be a web server, a database, or a cache service.
     - docker-compose.yml: Is a [YAML](https://en.wikipedia.org/wiki/YAML) configuration file that defines your application's services, network settings, volumes, and other configuration options.
 
 # CMS
+- Why Wordpress
+    - Wordpress was chosen because it has the highest number of people using it, so there is a lot of information online about it making searching for sollutions for problems easier.
+    - Wordpress is written in [PHP](https://en.wikipedia.org/wiki/PHP)
+
 - Pull
     - Pull cms system of your choise (In this case wordpress) by typing this line in your command prompt.
     `docker pull wordpress`
