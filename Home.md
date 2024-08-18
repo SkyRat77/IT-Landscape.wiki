@@ -23,8 +23,11 @@ A Docker image can then be started. A started image is then known as a container
     - A Dockerfile is a text file that contains instructions for building a Docker image.
     - It contains all the steps needed to configure the environment, build the application, and create the image needed to run the application in a container.
 
-![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)_Example Dockerfile_
+_Example Dockerfile_
+***
 
+![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)
+***
 - Docker Hub:
     - Docker Hub is a service provided by Docker which is used for sharing and finding container images.
     - Docker Hub is also the place where you can change your Docker account settings, and where you can carry out administrative tasks by using the Docker Admin Console if you have or work for an organisation that uses Docker.
@@ -85,8 +88,10 @@ This could for example be a web server, a database, or a cache service.
 
     - docker-compose.yml: Is a [YAML](https://en.wikipedia.org/wiki/YAML) configuration file that defines your application's services, network settings, volumes, and other configuration options.
 
-![Docker-compose yml - Docker - Visual Studio Code](https://github.com/user-attachments/assets/bc0ceae9-d664-4eb2-a46b-740ebd05b34d)_Example yml_
-
+_Example yml_
+***
+![Docker-compose yml - Docker - Visual Studio Code](https://github.com/user-attachments/assets/bc0ceae9-d664-4eb2-a46b-740ebd05b34d)
+***
 # CMS
 - Why Wordpress
     - Wordpress was chosen because it has the highest number of people using it, so there is a lot of information online about it, making searching for sollutions for problems easier.
