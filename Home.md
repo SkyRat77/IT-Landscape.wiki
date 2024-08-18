@@ -33,6 +33,7 @@ _Example Dockerfile_
     - Docker Hub is also the place where you can change your Docker account settings, and where you can carry out administrative tasks by using the Docker Admin Console if you have or work for an organisation that uses Docker.
 
 - Installation:
+        - Docker has made manuals for [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/) and [Linux](https://docs.docker.com/desktop/install/linux-install/) in case you have problems with the installation process.
     - Download the Docker Desktop variant for your computertype [here](https://www.docker.com/products/docker-desktop/). It automatically detects your operating system.
 
 ![Docker](https://github.com/user-attachments/assets/67d490bc-fc86-496d-ad0e-2597efabad25)
@@ -95,9 +96,9 @@ _Example yml_
 # CMS
 - Why Wordpress
     - Wordpress was chosen because it has the highest number of people using it, so there is a lot of information online about it, making searching for sollutions for problems easier.
-    - Wordpress is an open-source CMS with a lot of themes and plugins available.
-    - Harvard University uses Wordpress for their website
-    - Wordpress is written in [PHP](https://en.wikipedia.org/wiki/PHP)
+    - Wordpress is an open-source CMS with a lot of [themes](https://wordpress.org/themes/) and [plugins](https://wordpress.org/plugins/) available.
+    - Harvard University, Microsoft & Nasa use Wordpress for their websites.
+    - Wordpress is written in [PHP](https://en.wikipedia.org/wiki/PHP).
 
 - Pull
     - Pull cms system of your choise (In this case wordpress) by typing this line in your command prompt.
