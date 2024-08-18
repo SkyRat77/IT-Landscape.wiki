@@ -11,13 +11,13 @@ This can be done by the use of a dockerfile. This file contains instructions to 
 A Docker image can then be started. A started image is then known as a container.
 
 - Images:
-    - Docker-images are read-only templates with wich Docker-containers can be made.
+    - Docker-images are read-only templates with which Docker-containers can be made.
     - Docker-images form the base of Docker-containers.
-    - Images contain the applicationcode, runtime, libraries, dependencies and other configurationfiles that are needed to run an application.
+    - Images contain the application code, runtime, libraries, dependencies and other configuration files that are needed to run an application.
 
 - Containers:
     - Docker-containers are portable, executable units that are based on Docker-images.
-    - Every container is isolated from other containers and contain all that is needed to run a specific application, including the runtime, files en resources.
+    - Every container is isolated from other containers and contains all that is needed to run a specific application, including the runtime, files en resources.
 
 - Dockerfile:
     - A Dockerfile is a text file that contains instructions for building a Docker image.
@@ -32,7 +32,7 @@ A Docker image can then be started. A started image is then known as a container
 
 ![Docker](https://github.com/user-attachments/assets/67d490bc-fc86-496d-ad0e-2597efabad25)
 
-    - Right clik on the downloaded installation file and "run as Administartor"
+    - Right clik on the downloaded installation file and "run as Administrator"
     - Click on OK to continue the installation
 
 ![Docker_wininstall1](https://github.com/user-attachments/assets/051e2300-2f15-4ec8-aa4a-e4e729010bd4)
@@ -63,7 +63,7 @@ A Docker image can then be started. A started image is then known as a container
     - docker run : to be able to open the file.
     - -d : To open the container in detached mode (In background).
     - -p 80:80 : Assigns port 80 of the host to port 80 of the container.
-    - Docker/getting-started : the image being used You can combine multiple flags such as -dp to shorten the entire command.
+    - Docker/getting-started : the image which is being used (You can combine multiple flags such as -dp to shorten the entire command.)
     - docker build -t getting-started : This command uses the Dockerfile to create a new container image.
     - docker ps : to get the ID of the container.
     - docker stop : to stop the container.
@@ -82,7 +82,7 @@ This could for example be a web server, a database, or a cache service.
 
 # CMS
 - Why Wordpress
-    - Wordpress was chosen because it has the highest number of people using it, so there is a lot of information online about it making searching for sollutions for problems easier.
+    - Wordpress was chosen because it has the highest number of people using it, so there is a lot of information online about it, making searching for sollutions for problems easier.
     - Wordpress is written in [PHP](https://en.wikipedia.org/wiki/PHP)
 
 - Pull
@@ -102,7 +102,7 @@ This could for example be a web server, a database, or a cache service.
     - All relational databases use SQL to allow developers to communicate with the database using a common language.
     - Relational databases can be costly to set up and scale. Performance and cost are big factors in using a relational database in an application.
 - Non-Relational Databases
-    - Non-relational databases, another common database class, refer to any database that does not follow the relational model.
+    - Non-relational databases, another common database class, refers to any database that does not follow the relational model.
     - Non-relational databases typically have a more flexible schema and are more easily scaled than relational databases. However, the unstructured nature of the data can make it difficult to maintain, and each non-relational database has its own query language.
 
 In the world of databases, there are many options for how our data can be stored.
@@ -114,12 +114,12 @@ In the world of databases, there are many options for how our data can be stored
 - Common types of NoSQL databases include key-value, document, graph, and column-oriented.
 
 - MongoDB is a NoSQL document database. This means that data entries in the database are stored inside documents within collections.
-- Choosing to use MongoDB has some key benefits:
-- Flexibility and Scalability
-- Developer Friendly
-- Diverse Cloud Tooling
+     - Choosing to use MongoDB has some key benefits:
+     - Flexibility and Scalability
+     - Developer Friendly
+     - Diverse Cloud Tooling
 
-- A MongoDB instance can contain many databases, and within a database are collections of similar data. Collections contain individual records called documents that are stored as field-value pairs.
+- A MongoDB instance can contain many databases, and within a database there are collections of similar data. Collections contain individual records called documents that are stored as field-value pairs.
     
 - JSON is a human-readable but inefficient format for storing data; conversely, BSON is not human-readable but is highly efficient.
     
