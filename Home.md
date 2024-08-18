@@ -23,21 +23,25 @@ A Docker image can then be started. A started image is then known as a container
     - A Dockerfile is a text file that contains instructions for building a Docker image.
     - It contains all the steps needed to configure the environment, build the application, and create the image needed to run the application in a container.
 
+- Docker Hub:
+    - Docker Hub is a service provided by Docker which is used for sharing and finding container images.
+    - Docker Hub is also the place where you can change your Docker account settings, and where you can carry out administrative tasks by using the Docker Admin Console if you have or work for an organisation that uses Docker.
+
 - Installation:
     - download the Docker Desktop variant for your computertype [here](https://www.docker.com/products/docker-desktop/).
     - Type the following command in your terminal: docker run -dp 80:80 docker/getting-started
     - Open your browser to http://localhost with the aforementioned port 80:80 like [this](http://localhost:8080/).
 
-- code
+- Basic Commands
 
-    `docker run : to be able to open the file`
-    `-d : To open the container in detached mode (In background)`
-    `-p 80:80 : Assigns port 80 of the host to port 80 of the container`
-    `Docker/getting-started : the image being used You can combine multiple flags such as -dp to shorten the entire command.`
-    `docker build -t getting-started : This command uses the Dockerfile to create a new container image`
-    `docker ps : to get the ID of the container`
-    `docker stop : to stop the container`
-    `docker rm : to remove the container`
+    - docker run : to be able to open the file.
+    - -d : To open the container in detached mode (In background).
+    - -p 80:80 : Assigns port 80 of the host to port 80 of the container.
+    - Docker/getting-started : the image being used You can combine multiple flags such as -dp to shorten the entire command.
+    - docker build -t getting-started : This command uses the Dockerfile to create a new container image.
+    - docker ps : to get the ID of the container.
+    - docker stop : to stop the container.
+    - docker rm : to remove the container.
 
 - Docker Compose
 
