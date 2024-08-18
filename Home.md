@@ -23,7 +23,7 @@ A Docker image can then be started. A started image is then known as a container
     - A Dockerfile is a text file that contains instructions for building a Docker image.
     - It contains all the steps needed to configure the environment, build the application, and create the image needed to run the application in a container.
 
-![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)
+![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)_Example Dockerfile_
 
 - Docker Hub:
     - Docker Hub is a service provided by Docker which is used for sharing and finding container images.
@@ -63,9 +63,12 @@ A Docker image can then be started. A started image is then known as a container
 - Basic Commands
 
     - docker run : to be able to open the file.
-    - -d : To open the container in detached mode (In background).
-    - -p 80:80 : Assigns port 80 of the host to port 80 of the container.
-    - Docker/getting-started : the image which is being used (You can combine multiple flags such as -dp to shorten the entire command.)
+        - -d : To open the container in detached mode (In background).
+        - -p 80:80 : Assigns port 80 of the host to port 80 of the container.
+            `docker run -d -p 80:80 docker/getting-started`
+        - Docker/getting-started : the image which is being used
+        - (You can combine multiple flags such as -dp to shorten the entire command.)
+            `docker run -dp 80:80 docker/getting-started`
     - docker build -t getting-started : This command uses the Dockerfile to create a new container image.
     - docker ps : to get the ID of the container.
     - docker stop : to stop the container.
@@ -82,7 +85,7 @@ This could for example be a web server, a database, or a cache service.
 
     - docker-compose.yml: Is a [YAML](https://en.wikipedia.org/wiki/YAML) configuration file that defines your application's services, network settings, volumes, and other configuration options.
 
-![Docker-compose yml - Docker - Visual Studio Code](https://github.com/user-attachments/assets/bc0ceae9-d664-4eb2-a46b-740ebd05b34d)
+![Docker-compose yml - Docker - Visual Studio Code](https://github.com/user-attachments/assets/bc0ceae9-d664-4eb2-a46b-740ebd05b34d)_Example yml_
 
 # CMS
 - Why Wordpress
@@ -158,4 +161,3 @@ In the world of databases, there are many options for how our data can be stored
 - Embedded data models are denormalized; they use nested documents inside of collections to create relationships.
 
 ![MongoDB](https://github.com/user-attachments/assets/3e672773-cbe8-4d45-b6c9-aa51ec555022)
-
