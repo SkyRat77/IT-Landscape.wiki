@@ -1,4 +1,4 @@
-A Wiki made for It-Landscapes
+A Wiki made for IT-Landscapes
 
 # Docker
 
