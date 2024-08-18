@@ -31,7 +31,7 @@ A Docker image can then be started. A started image is then known as a container
     - Download the Docker Desktop variant for your computertype [here](https://www.docker.com/products/docker-desktop/). It automatically detects your operating system.
 ![Docker](https://github.com/user-attachments/assets/67d490bc-fc86-496d-ad0e-2597efabad25)
     - Type the following command in your terminal: docker run -dp 80:80 docker/getting-started
-    - Open your browser to http://localhost with the aforementioned port 80:80 like [this](http://localhost:8080/).
+    - Open your browser to http://localhost with the aforementioned port 80:80 like [this](http://localhost:8080/) (Note this only works when the container is running).
 
 - Basic Commands
 
