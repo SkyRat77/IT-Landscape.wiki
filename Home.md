@@ -87,6 +87,8 @@ This could for example be a web server, a database, or a cache service.
 # CMS
 - Why Wordpress
     - Wordpress was chosen because it has the highest number of people using it, so there is a lot of information online about it, making searching for sollutions for problems easier.
+    - Wordpress is an open-source CMS with a lot of themes and plugins available.
+    - Harvard University uses Wordpress for their website
     - Wordpress is written in [PHP](https://en.wikipedia.org/wiki/PHP)
 
 - Pull
@@ -96,6 +98,26 @@ This could for example be a web server, a database, or a cache service.
 ![Wordpress](https://github.com/user-attachments/assets/83a02352-b6ca-4fec-b243-59cde48f340f)
 
 # Databases
+- Installing MongoDB
+    - Download the MongoDB Community .msi installer from the following link: [MongoDB Download Center](https://www.mongodb.com/try/download/community?tck=docs_server)
+    - In the Version dropdown, select the version of MongoDB to download (It automatically detects your operating system.)
+    - In the Package dropdown, select msi.
+    - Click Download.
+
+![Download MongoDB Community Server _ MongoDB](https://github.com/user-attachments/assets/666299b0-2a78-4267-9173-1d88060acde4)
+
+    - Run the MongoDB installer.
+    - Go to the directory where you downloaded the MongoDB installer (.msi file). By default, this is your Downloads directory.
+    - Double-click the .msi file.
+
+    - Follow the MongoDB Community Edition installation wizard.
+    - The wizard steps you through the installation of MongoDB and MongoDB Compass.
+
+- Choose Setup Type
+    - You can choose either the Complete (recommended for most users) or Custom setup type. The Complete setup option installs MongoDB and the MongoDB tools to the default location.
+    - The Custom setup option allows you to specify which executables are installed and where.
+    You can set up MongoDB as a Windows service during the install or just install the binaries.
+
 - Databases
     - Databases are systems that store, modify, and access structured collections of information electronically.
     - Database Management Systems (DBMS) allow developers to communicate via code or a graphical user interface with a database.
