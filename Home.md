@@ -97,7 +97,7 @@ _Example yml_
 - Why Wordpress
     - Wordpress was chosen because it has the highest number of people using it, so there is a lot of information online about it, making searching for sollutions for problems easier.
     - Wordpress is an open-source CMS with a lot of [themes](https://wordpress.org/themes/) and [plugins](https://wordpress.org/plugins/) available.
-    - Harvard University, Microsoft & Nasa use Wordpress for their websites.
+    - Harvard University, Microsoft, Nasa & thousands of others use Wordpress for their websites.
     - Wordpress is written in [PHP](https://en.wikipedia.org/wiki/PHP).
 
 - Pull
