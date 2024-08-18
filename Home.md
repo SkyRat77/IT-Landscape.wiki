@@ -7,7 +7,7 @@ It allows applications and their dependencies to be isolated in lightweight, sel
 These containers can then be used on nearly every system with Docker installed, regardless of the underlying infrastructure.
 
 - Docker containers have to be created first before you can use them.
-This cab ve done by the use of a dockerfile. This file contains instructions to build an image.
+This can be done by the use of a dockerfile. This file contains instructions to build an image.
 A Docker image can then be started. A started image is then known as a container.
 
 - Images:
