@@ -29,9 +29,34 @@ A Docker image can then be started. A started image is then known as a container
 
 - Installation:
     - Download the Docker Desktop variant for your computertype [here](https://www.docker.com/products/docker-desktop/). It automatically detects your operating system.
+
 ![Docker](https://github.com/user-attachments/assets/67d490bc-fc86-496d-ad0e-2597efabad25)
+
+    - Right clik on the downloaded installation file and "run as Administartor"
+    - Click on OK to continue the installation
+
+![Docker_wininstall1](https://github.com/user-attachments/assets/051e2300-2f15-4ec8-aa4a-e4e729010bd4)
+
+    - Unpacking & Installation starts
+
+![Docker_wininstall2](https://github.com/user-attachments/assets/2572b0b4-0ade-474d-a4f1-e9ef224ec71f)
+
+    - Click on "Close and restart" to finish the installation
+
+![Docker_wininstall3](https://github.com/user-attachments/assets/e10e4731-3689-4d7f-823d-74b5dc9781d7)
+
+    - Docker is almost installed, and a desktop icon is created.
+    - Start the docker application and complete the installation of "Docker Desktop" by clicking on Finish.
+
+![Docker_wininstall4](https://github.com/user-attachments/assets/00289d38-bee3-4009-8b85-9db08e4b786c)
+
     - Type the following command in your terminal: docker run -dp 80:80 docker/getting-started
+
+![Command Prompt](https://github.com/user-attachments/assets/85e1cca4-c9e9-4181-97b9-4d90d9edbd91)
+
     - Open your browser to http://localhost with the aforementioned port 80:80 like [this](http://localhost:8080/) (Note this only works when the container is running).
+
+![Getting Started](https://github.com/user-attachments/assets/e49b235c-9099-4b64-ae60-290aadc82b5d)
 
 - Basic Commands
 
