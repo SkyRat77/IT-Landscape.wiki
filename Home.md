@@ -100,3 +100,6 @@ In the world of databases, there are many options for how our data can be stored
 - Embedded documents and references are two of the most common ways to model data. These two methods help define the relationships between the data in collections.
 - Reference-based data models are normalized; they use links inside of the data (typically via the `_id` field) to create relationships.
 - Embedded data models are denormalized; they use nested documents inside of collections to create relationships.
+
+![MongoDB](https://github.com/user-attachments/assets/3e672773-cbe8-4d45-b6c9-aa51ec555022)
+
