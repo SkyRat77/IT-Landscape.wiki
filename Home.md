@@ -6,13 +6,13 @@ A Wiki made for It-Landscapes
 It allows applications and their dependencies to be isolated in lightweight, self-functioning environments known as Docker-containers.
 These containers can then be used on nearly every system with Docker installed, regardless of the underlying infrastructure.
 
-- Docker containers have to first get created before you can use them.
-This happens by use of a dockerfile. This file contains instructions to build an image.
+- Docker containers have to be created first before you can use them.
+This cab ve done by the use of a dockerfile. This file contains instructions to build an image.
 A Docker image can then be started. A started image is then known as a container.
 
 - Images:
-    - Docker-images form the base of Docker-containers.
     - Docker-images are read-only templates with wich Docker-containers can be made.
+    - Docker-images form the base of Docker-containers.
     - Images contain the applicationcode, runtime, libraries, dependencies and other configurationfiles that are needed to run an application.
 
 - Containers:
@@ -28,7 +28,8 @@ A Docker image can then be started. A started image is then known as a container
     - Docker Hub is also the place where you can change your Docker account settings, and where you can carry out administrative tasks by using the Docker Admin Console if you have or work for an organisation that uses Docker.
 
 - Installation:
-    - download the Docker Desktop variant for your computertype [here](https://www.docker.com/products/docker-desktop/).
+    - Download the Docker Desktop variant for your computertype [here](https://www.docker.com/products/docker-desktop/). It automatically detects your operating system.
+![Docker](https://github.com/user-attachments/assets/67d490bc-fc86-496d-ad0e-2597efabad25)
     - Type the following command in your terminal: docker run -dp 80:80 docker/getting-started
     - Open your browser to http://localhost with the aforementioned port 80:80 like [this](http://localhost:8080/).
 
@@ -65,7 +66,7 @@ This could for example be a web server, a database, or a cache service.
 
 ![Wordpress](https://github.com/user-attachments/assets/83a02352-b6ca-4fec-b243-59cde48f340f)
 
-# Databanken
+# Databases
 - Databases
     - Databases are systems that store, modify, and access structured collections of information electronically.
     - Database Management Systems (DBMS) allow developers to communicate via code or a graphical user interface with a database.
